@@ -17,7 +17,12 @@ for (const card of cards) {
   if (!/href="https:\/\/lesps\.github\.io\/[^"]+\/"/.test(card)) errors.push(`${name}: no app link`);
   if (!/class="src" href="https:\/\/github\.com\/lesps\/[^"]+"/.test(card)) errors.push(`${name}: no source link`);
   if (!/data-kind="(game|reading|tool)"/.test(card)) errors.push(`${name}: unknown data-kind`);
+  const installable = /data-install/.test(card);
+  const badged = /class="badge"/.test(card);
+  if (installable !== badged) errors.push(`${name}: data-install and the install badge must go together`);
 }
+
+if (/data-install/.test(html) && !/id="install"/.test(html)) errors.push('installable apps but no #install section');
 
 if (errors.length) {
   console.error(errors.join('\n'));
