@@ -11,7 +11,7 @@ A landing page for the apps I've built with Claude, each with a screenshot and a
 - `img/`: phone-size screenshots (600×900 WebP) of each live app, named after its repo, and `og.png`, the 1200×630 link-preview image.
 - `scripts/check.mjs`: sanity check that every card has an existing screenshot, alt text, an app link and a source link. Runs in CI (`.github/workflows/check.yml`) on every pull request and push to `main`.
 
-No build step: GitHub Pages serves the repo root as is. Fonts (Fraunces and Inter) load from Google Fonts with system fallbacks.
+No build step: `.github/workflows/pages.yml` runs the check and deploys the repo root to GitHub Pages on every push to `main`. Fonts (Fraunces and Inter) load from Google Fonts with system fallbacks.
 
 ## Adding an app
 
