@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Things I've made with Claude</title>
+<meta name="description" content="A handful of small apps and games I've built with Claude: a bedtime story reader, a tidying game, a chess variant and more. All free, all in your browser.">
+<meta property="og:title" content="Things I've made with Claude">
+<meta property="og:description" content="A handful of small apps and games I've built with Claude. All free, all in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lesps.github.io/directory/">
+<meta property="og:image" content="https://lesps.github.io/directory/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4b63f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#2a1f0a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%B0%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="intro">
+      <h1>Things I've made with&nbsp;Claude</h1>
+      <p class="lede">Hi, I'm Spencer. These are the little apps I've built with Claude, mostly for my family, my hobbies, and my own curiosity. Every one of them is free, runs right in your browser, and (as far as I know) works.</p>
+      <nav class="filters" aria-label="Filter apps">
+        <button type="button" aria-pressed="true" data-filter="all">Everything</button>
+        <button type="button" aria-pressed="false" data-filter="game">Games</button>
+        <button type="button" aria-pressed="false" data-filter="reading">Reading</button>
+        <button type="button" aria-pressed="false" data-filter="tool">Tools</button>
+      </nav>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <img src="img/bedtime-stories.webp" width="600" height="900" alt="">
+      <img src="img/schism-chess.webp" width="600" height="900" alt="">
+      <img src="img/tidy-simulator.webp" width="600" height="900" alt="">
+      <img src="img/banana.webp" width="600" height="900" alt="">
+      <img src="img/horse-codex.webp" width="600" height="900" alt="">
+    </div>
+  </div>
+</header>
+
+<main class="grid" id="apps">
+
+  <article class="card" data-kind="game" style="--tint:#f9dbe3;--ink:#7a2e45">
+    <a class="shot" href="https://lesps.github.io/tidy-simulator/" aria-label="Open Tidy Simulator">
+      <img src="img/tidy-simulator.webp" width="600" height="900" alt="Tidy Simulator's home screen: a dollhouse with one room unlocked and a Start your first run button" loading="lazy" decoding="async">
+    </a>
+    <div class="body">
+      <p class="tag">Game</p>
+      <h2><a href="https://lesps.github.io/tidy-simulator/">Tidy Simulator</a></h2>
+      <p>My wife wanted a calm tidying game, and every one she found was buried under ads. So I made her one. You sort a cluttered room into baskets three things at a time, and the house opens up one room at a time. No ads, I promise.</p>
+      <p class="links"><a href="https://lesps.github.io/tidy-simulator/">Play</a><a class="src" href="https://github.com/lesps/tidy-simulator">Source</a></p>
+    </div>
+  </article>
+
+  <article class="card" data-kind="reading" style="--tint:#f2e2cf;--ink:#8b3a12">
+    <a class="shot" href="https://lesps.github.io/bedtime-stories/" aria-label="Open Storybook">
+      <img src="img/bedtime-stories.webp" width="600" height="900" alt="Storybook's library: a Surprise me button above collections like The Aesop for Children and Grimms' Fairy Tales" loading="lazy" decoding="async">
+    </a>
+    <div class="body">
+      <p class="tag">Reading</p>
+      <h2><a href="https://lesps.github.io/bedtime-stories/">Storybook</a></h2>
+      <p>Nearly 1,500 public-domain children's stories, from Aesop and Grimm to the Mabinogion and the Kalevala, in one calm reader that works offline. There's a Surprise button for the nights nobody can decide. It started as a bedtime-story app and has been turning into a world mythology library; I suppose that was inevitable.</p>
+      <p class="links"><a href="https://lesps.github.io/bedtime-stories/">Read</a><a class="src" href="https://github.com/lesps/bedtime-stories">Source</a></p>
+    </div>
+  </article>
+
+  <article class="card" data-kind="reading" style="--tint:#dcebe4;--ink:#1f5a45">
+    <a class="shot" href="https://lesps.github.io/library/" aria-label="Open Catalog">
+      <img src="img/library.webp" width="600" height="900" alt="Catalog's empty library, with a cartoon cat in glasses reading a book and buttons to import from Goodreads or add a book" loading="lazy" decoding="async">
+    </a>
+    <div class="body">
+      <p class="tag">Reading</p>
+      <h2><a href="https://lesps.github.io/library/">Catalog</a></h2>
+      <p>Goodreads, minus the social network. Bring over your shelves, track what you're reading, and swipe through recommendations worked out on your own device. It is also, for reasons I can't fully defend, looked after by cats.</p>
+      <p class="links"><a href="https://lesps.github.io/library/">Open</a><a class="src" href="https://github.com/lesps/library">Source</a></p>
+    </div>
+  </article>
+
+  <article class="card" data-kind="tool" style="--tint:#fbe7a6;--ink:#6b4d00">
+    <a class="shot" href="https://lesps.github.io/Banana/" aria-label="Open Banana">
+      <img src="img/banana.webp" width="600" height="900" alt="Banana's Today screen with buttons for half to three bananas and two bananas sitting on a plate" loading="lazy" decoding="async">
+    </a>
+    <div class="body">
+      <p class="tag">Tool</p>
+      <h2><a href="https://lesps.github.io/Banana/">Banana</a></h2>
+      <p>Counting calories is tedious, so I count bananas instead. One banana is about 100 calories: a latte is one, a burrito bowl is three, and logging takes a tap. Inspired by the iOS app One Banana, and it works offline once it's on your Home Screen.</p>
+      <p class="links"><a href="https://lesps.github.io/Banana/">Open</a><a class="src" href="https://github.com/lesps/Banana">Source</a></p>
+    </div>
+  </article>
+
+  <article class="card" data-kind="reading" style="--tint:#d8edc4;--ink:#3c6a1c">
+    <a class="shot" href="https://lesps.github.io/horse-codex/" aria-label="Open Horse Breeds Explorer">
+      <img src="img/horse-codex.webp" width="600" height="900" alt="A pixel-art paddock full of horses of different breeds and sizes" loading="lazy" decoding="async">
+    </a>
+    <div class="body">
+      <p class="tag">Reading</p>
+      <h2><a href="https://lesps.github.io/horse-codex/">Horse Breeds Explorer</a></h2>
+      <p>A gift for my mom, who loves horses. Every breed wanders a pixel-art paddock at its real relative size (the Shire really is that much bigger than a Shetland), and clicking around the grass turns up hats, treats and decorations for the herd.</p>
+      <p class="links"><a href="https://lesps.github.io/horse-codex/">Visit the stable</a><a class="src" href="https://github.com/lesps/horse-codex">Source</a></p>
+    </div>
+  </article>
+
+  <article class="card" data-kind="game" style="--tint:#1d2533;--ink:#9fd3ec">
+    <a class="shot" href="https://lesps.github.io/schism-chess/" aria-label="Open Schism Chess">
+      <img src="img/schism-chess.webp" width="600" height="900" alt="A Schism Chess board: the Phantom army with ghostly thralls facing the Wild army's behemoths and broncos" loading="lazy" decoding="async">
+    </a>
+    <div class="body">
+      <p class="tag">Game</p>
+      <h2><a href="https://lesps.github.io/schism-chess/">Schism Chess</a></h2>
+      <p>Chess, except each player secretly picks one of six lopsided armies before the first move: ghosts that give unblockable check, twin kings, a siege behemoth. You win by checkmate or by marching your king across the middle of the board. Play on one phone, or by mail with a link after each move.</p>
+      <p class="links"><a href="https://lesps.github.io/schism-chess/">Play</a><a class="src" href="https://github.com/lesps/schism-chess">Source</a></p>
+    </div>
+  </article>
+
+  <article class="card" data-kind="tool" style="--tint:#2f4636;--ink:#cfe6c9">
+    <a class="shot" href="https://lesps.github.io/ginormosia-resource-map/" aria-label="Open Ginormosia Resource Map">
+      <img src="img/ginormosia-resource-map.webp" width="600" height="900" alt="A map of Ginormosia with a pin on each of its fifteen regions and filters for ore, trees, fish and monsters" loading="lazy" decoding="async">
+    </a>
+    <div class="body">
+      <p class="tag">Tool</p>
+      <h2><a href="https://lesps.github.io/ginormosia-resource-map/">Ginormosia Resource Map</a></h2>
+      <p>Every ore, tree, fish and monster in Fantasy Life i's open world, on one map. I got tired of flipping between a stack of wikis (some of them in Japanese) to find where Platinum shows up, so now I don't have to. Fan-made and unofficial.</p>
+      <p class="links"><a href="https://lesps.github.io/ginormosia-resource-map/">Open the map</a><a class="src" href="https://github.com/lesps/ginormosia-resource-map">Source</a></p>
+    </div>
+  </article>
+
+  <article class="card" data-kind="game" style="--tint:#efe4d4;--ink:#6e4314">
+    <a class="shot" href="https://lesps.github.io/microscope-solo-engine/" aria-label="Open Solo Microscope">
+      <img src="img/microscope-solo-engine.webp" width="600" height="900" alt="Solo Microscope's New game screen with starting seeds like The Salt Road and Roll Crossroads" loading="lazy" decoding="async">
+    </a>
+    <div class="body">
+      <p class="tag">Game</p>
+      <h2><a href="https://lesps.github.io/microscope-solo-engine/">Solo Microscope</a></h2>
+      <p>Microscope is a tabletop game about building a history together; this is my way of playing it alone, as a writing exercise. It rolls tone, placement and the odd reversal to stand in for the friends who'd normally push back on my ideas. No AI and no server; your histories live in your browser.</p>
+      <p class="links"><a href="https://lesps.github.io/microscope-solo-engine/">Start a history</a><a class="src" href="https://github.com/lesps/microscope-solo-engine">Source</a></p>
+    </div>
+  </article>
+
+  <article class="card" data-kind="tool" style="--tint:#26231c;--ink:#e2c062">
+    <a class="shot" href="https://lesps.github.io/premise-challenger/" aria-label="Open Pressure Test">
+      <img src="img/premise-challenger.webp" width="600" height="900" alt="Pressure Test's Logical Fallacies library, starting with Ad Hominem and Tu Quoque" loading="lazy" decoding="async">
+    </a>
+    <div class="body">
+      <p class="tag">Tool</p>
+      <h2><a href="https://lesps.github.io/premise-challenger/">Pressure Test</a></h2>
+      <p>I tend to reach conclusions fast and skip the audit. This makes me do the audit: write down a belief, then answer how I know it, what the best case against it is, and what would change my mind. There's also a fallacies library and quiz, for when I'd like to be humbled.</p>
+      <p class="links"><a href="https://lesps.github.io/premise-challenger/">Open</a><a class="src" href="https://github.com/lesps/premise-challenger">Source</a></p>
+    </div>
+  </article>
+
+  <article class="card" data-kind="tool" style="--tint:#1c1b18;--ink:#eac15a">
+    <a class="shot" href="https://lesps.github.io/spastic-typer/" aria-label="Open Personality Suite">
+      <img src="img/spastic-typer.webp" width="600" height="900" alt="Personality Suite's Guided Typer with Enneagram, MBTI and Instinct Stack assessments" loading="lazy" decoding="async">
+    </a>
+    <div class="body">
+      <p class="tag">Tool</p>
+      <h2><a href="https://lesps.github.io/spastic-typer/">Personality Suite</a></h2>
+      <p>Adaptive quizzes for Enneagram, MBTI and instinctual stack, each of which stops asking once the answer is clear. Then the Compare page lays out the dynamics between two to six people. Yes, I'm the person who brings this up at dinner.</p>
+      <p class="links"><a href="https://lesps.github.io/spastic-typer/">Take the quizzes</a><a class="src" href="https://github.com/lesps/spastic-typer">Source</a></p>
+    </div>
+  </article>
+
+  <article class="card" data-kind="reading" style="--tint:#16260f;--ink:#d6aa43">
+    <a class="shot" href="https://lesps.github.io/root-strategy-guide/" aria-label="Open Root Strategy Guide">
+      <img src="img/root-strategy-guide.webp" width="600" height="900" alt="The Root Strategy Guide's faction list, from Marquise de Cat to Keepers in Iron" loading="lazy" decoding="async">
+    </a>
+    <div class="body">
+      <p class="tag">Reading</p>
+      <h2><a href="https://lesps.github.io/root-strategy-guide/">Root Strategy Guide</a></h2>
+      <p>All ten factions of Root, from the Marquise de Cat to the Keepers in Iron, with how each one wants to win and a side-by-side comparison of the lot. Handy before game night, especially if you've just been handed a faction you've never played.</p>
+      <p class="links"><a href="https://lesps.github.io/root-strategy-guide/">Read the guide</a><a class="src" href="https://github.com/lesps/root-strategy-guide">Source</a></p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="foot">
+  <p>Built with <a href="https://claude.ai/code">Claude Code</a> and hosted on GitHub Pages. The code for everything here is on <a href="https://github.com/lesps">GitHub</a>.</p>
+</footer>
+
+<script>
+  const buttons = document.querySelectorAll('.filters button');
+  const cards = document.querySelectorAll('.card');
+  buttons.forEach(b => b.addEventListener('click', () => {
+    const f = b.dataset.filter;
+    buttons.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    cards.forEach(c => { c.hidden = f !== 'all' && c.dataset.kind !== f; });
+  }));
+</script>
+</body>
+</html>
